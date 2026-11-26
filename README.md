@@ -118,6 +118,8 @@ sequence and the reasoning behind each check, is in **[SKILL.md](SKILL.md)**
 (Chinese). It is written to be used as a Claude-style skill: drop the directory
 into a skills folder and the agent picks it up.
 
+A separate problem that costs more time than any of the above: **getting a trustworthy RVA on a build you did not analyse**. That discipline — build identity, three ways to a candidate RVA, and the two proofs before arming a hook — is in **[references/rva-locating.md](references/rva-locating.md)**.
+
 ## How the registration table is read
 
 Generated code, one entry at a time:
